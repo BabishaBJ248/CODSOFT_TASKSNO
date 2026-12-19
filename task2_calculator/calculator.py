@@ -11,18 +11,22 @@ def divide(a, b):
     if b == 0:
         raise ValueError("Cannot divide by zero")
     return a / b
+
 def power(a, b):
     return a ** b
+
 def modulus(a, b):
     if b == 0:
         raise ValueError("Cannot take modulus by zero")
     return a % b
+
 def get_number(num):
     while True:
         try:
             return float(input(num))
         except ValueError:
              print("Invalid input. Please enter a number.")
+
 operations = {
     "+": add,
     "-": subtract,
@@ -31,6 +35,7 @@ operations = {
     "**":power,
     "%":modulus,
 }
+
 def main():
     print("----Simple Calculator----")
     while True:
